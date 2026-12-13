@@ -9,11 +9,12 @@ train and test a relatively simplistic fraud detection model. In exploring this
 content, you will become familiar with the OpenShift AI offering and
 common workflows to use with it. This repo uses RHOAI ModelMesh to deploy the
 model which uses OpenVino Model Server (OVMS) under the hood.
-
+ 
 This version of the demonstration showcases several important tools for data science workflows in Starburst. The demonstration covers reading/writing from AWS S3, writing federated queries from multiple data sources, and utilizing materialized views.
 
 ## Access OpenShift AI
 **IMPORTANT!!**
+
 
 In order to use the content in this repository, you need to already have access
 to an OpenShift AI environment. You can have access in two ways:
